@@ -1,0 +1,23 @@
+{
+  "warehouse": {
+    "id": 2,
+    "capacity": 4096
+  },
+  "products": [
+    {
+      "id": 257,
+      "quantity": 10
+    },
+    {
+      "id": 258,
+      "quantity": 32
+    }
+  ],
+  "thresholds": [
+    10,
+    20,
+    50
+  ],
+  "reserved": [],
+  "metadata": {}
+}

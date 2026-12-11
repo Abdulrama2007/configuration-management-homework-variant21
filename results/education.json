@@ -1,0 +1,31 @@
+{
+  "course": {
+    "id": 21,
+    "passmark": 60,
+    "grades": [
+      80,
+      90,
+      100
+    ]
+  },
+  "groups": [
+    {
+      "id": 18,
+      "students": 25
+    },
+    {
+      "id": 19,
+      "students": 24
+    }
+  ],
+  "attendance": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}
